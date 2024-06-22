@@ -7,10 +7,15 @@ SOF-ELK GitHub Repo:
 https://github.com/philhagen/sof-elk
 
 OSINT Links:
+
 https://centralops.net
+
 https://dnsdumpster.com
+
 https://shodan.io
+
 https://leakix.net
+
 https://search.censys.io
 
 Week 1 - FINAL Quiz: 
