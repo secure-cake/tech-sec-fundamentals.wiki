@@ -21,5 +21,12 @@ https://leakix.net
 
 https://search.censys.io
 
-Week 1 - FINAL Quiz: 
+Misc Links:
+
+https://browserling.com
+
+https://urlscan.io
+
+## Week 1 - FINAL Quiz: 
+
 https://form.jotform.com/241736756150155
