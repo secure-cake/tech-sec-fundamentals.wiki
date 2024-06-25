@@ -29,6 +29,9 @@ https://urlscan.io
 
 https://adsecurity.org/?p=1515
 
+Video Links:
+
+https://youtu.be/IBeUz7zMN24?feature=shared [AD - Kerberoasting]
 
 ## Week 1 - FINAL Quiz: 
 
