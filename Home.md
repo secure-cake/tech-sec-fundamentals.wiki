@@ -27,6 +27,9 @@ https://browserling.com
 
 https://urlscan.io
 
+https://adsecurity.org/?p=1515
+
+
 ## Week 1 - FINAL Quiz: 
 
 https://form.jotform.com/241736756150155
