@@ -33,6 +33,11 @@ Video Links:
 
 https://youtu.be/IBeUz7zMN24?feature=shared [AD - Kerberoasting]
 
-## Week 1 - FINAL Quiz: 
+## Week 1 Course Links
+FINAL Quiz: 
 
 https://form.jotform.com/241736756150155
+
+Course Evaluation Form:
+
+https://bit.ly/be-week1-survey
