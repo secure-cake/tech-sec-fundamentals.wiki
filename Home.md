@@ -1,12 +1,17 @@
 # Welcome to the tech-sec-fundamentals wiki!
 
 OS Fundamentals: 
+
 https://learn.microsoft.com/en-us/sysinternals/
 
 SQL Query Lab:
+
+https://www.w3schools.com/sql/sql_intro.asp [start here]
+
 https://www.w3schools.com/sql/trysql.asp?filename=trysql_select_all
 
 SOF-ELK GitHub Repo:
+
 https://github.com/philhagen/sof-elk
 
 OSINT Links:
