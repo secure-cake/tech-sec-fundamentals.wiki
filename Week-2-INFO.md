@@ -25,6 +25,10 @@ https://www.phishtank.com/
 
 https://pulsedive.com/
 
+CTI Links (other):
+
+https://github.com/OpenCTI-Platform/opencti?tab=readme-ov-file
+
 ## MISC Long Commands:
 
 ### Lab 3.0: 
