@@ -5,7 +5,7 @@ SOF-ELK GitHub Repo:
 
 https://github.com/philhagen/sof-elk
 
-CTI Links:
+CTI Links [recommended]:
 
 https://www.virustotal.com
 
@@ -16,6 +16,14 @@ https://talosintelligence.com/
 https://unit42.paloaltonetworks.com/category/threat-research/
 
 https://otx.alienvault.com/
+
+CTI Links [New/Untested]:
+
+https://intelx.io/tools?tab=telegram
+
+https://www.phishtank.com/
+
+https://pulsedive.com/
 
 Misc Links:
 
