@@ -25,8 +25,6 @@ https://www.phishtank.com/
 
 https://pulsedive.com/
 
-Misc Links:
-
 ## MISC Long Commands:
 
 ### Lab 3.0: 
