@@ -7,12 +7,15 @@ https://github.com/philhagen/sof-elk
 
 CTI Links:
 
+https://www.virustotal.com
 
-https://shodan.io
+https://redcanary.com/topic/threat-intelligence/
 
-https://leakix.net
+https://talosintelligence.com/
 
-https://search.censys.io
+https://unit42.paloaltonetworks.com/category/threat-research/
+
+https://otx.alienvault.com/
 
 Misc Links:
 
