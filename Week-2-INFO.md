@@ -31,6 +31,14 @@ https://attack.mitre.org/
 
 https://github.com/OpenCTI-Platform/opencti?tab=readme-ov-file
 
+CVE Resources: 
+
+https://nvd.nist.gov/
+
+https://cve.mitre.org/
+
+https://www.cve.org/
+
 ## MISC Long Commands:
 
 ### Lab 3.0: 
