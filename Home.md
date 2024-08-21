@@ -1,4 +1,4 @@
-# Welcome to the tech-sec-fundamentals wiki!
+# Welcome to the tech-sec-fundamentals "WEEK 1" wiki!
 
 OS Fundamentals: 
 
