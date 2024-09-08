@@ -39,6 +39,10 @@ https://cve.mitre.org/
 
 https://www.cve.org/
 
+MISC Links: 
+
+https://detectfakes.kellogg.northwestern.edu/
+
 ## MISC Long Commands:
 
 ### Lab 3.0: 
