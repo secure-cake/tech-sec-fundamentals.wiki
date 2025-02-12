@@ -1,8 +1,14 @@
-# Welcome to the tech-sec-fundamentals "WEEK 1" wiki!
+## Welcome to "Technology & Security Fundamentals" [Week 1 & 2]
 
-OS Fundamentals: 
+### OS Fundamentals:
 
-https://learn.microsoft.com/en-us/sysinternals/
+Windows Commands: [Cheat Sheet](https://github.com/secure-cake/tech-sec-fundamentals/wiki/Windows-Command%E2%80%90Line%E2%80%90Interface-Guide)<br />
+Linux Commands: [Cheat Sheet](https://github.com/secure-cake/tech-sec-fundamentals/wiki/Linux-Command%E2%80%90Line%E2%80%90Interface-Guide)<br />
+
+### Misc Links:<br />
+Sysinternals: https://learn.microsoft.com/en-us/sysinternals/<br />
+Sysinternals Live: https://live.sysinternals.com<br />
+
 
 SQL Query Lab:
 
