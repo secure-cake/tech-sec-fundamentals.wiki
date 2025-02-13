@@ -1,6 +1,6 @@
 What follows are some useful PowerShell and CMD commands for review and investigation of Windows OS settings, configuration, and artifacts, broken down categorically, with roughly equivalent commands for both PowerShell and CMD: 
 
-## PowerShell: “general” ##  
+## General - PowerShell  
 Get help with PowerShell commands in general:<br />
 _NOTE: "Ctrl + L" = Clear the Screen!_<br />
 ```
@@ -30,7 +30,7 @@ Show PowerShell version information:
 $psversiontable
 ```
 ***
-## cmd: “general”
+## General - cmd
 Get help with cmd:<br />
 _NOTE: "cls" = Clear the Screen!_<br />
 ```
@@ -45,7 +45,7 @@ Get help for a specific cmd command:
 help tasklist 
 ```
 ***
-## cmd: “running processes”
+## Running Processes - cmd
 Show running processes:
 ```
 tasklist  
@@ -76,7 +76,7 @@ tasklist /v /fo csv >> tasklist-host123-06052024.csv
 ```
 ***
 
-## PowerShell: “running processes”
+## Running Processes - PowerShell
 Search for commands that include the word "process":  
 ```
 get-command *process  
@@ -119,7 +119,7 @@ ps | select-object processname,sessionid,id | export-csv c:\users\security\deskt
 ```
 ***
 
-## cmd: “network info”
+## Network Info - cmd
 View "ip configuration" command help:
 ```
 ipconfig /?  
@@ -161,7 +161,7 @@ Use the "tracert" command to "trace" the route from your host to "cisco.com" (ma
 tracert cisco.com
 ```
 ***
-## PowerShell: “network info”
+## Network Info - PowerShell
 Find all PowerShell commands with a "noun" containing "tcp" or "netip":
 ```  
 get-command -noun *tcp*
@@ -198,33 +198,97 @@ Trace the route from your host to "cisco.com":
 test-netconnection -traceroute cisco.com
 ```
 ***
-## cmd: “file system navigation”
-\>help | findstr /i file  
-\>cls [clear screen!]  
-\>help dir   
-\>cd..	[move up one directory][“..” up one level][“.\” current directory]  
-\>cd	[show current directory]  
-\>cd c:\users\administrator	[change to specified directory]  
-\>cd %userprofile%		[change to your user profile directory]  
-\>dir /ah /s ntuser.dat		[find “hidden” files named ntuser.dat in current dir and subdirectories]  
-\>attrib c:\users\administrator\ntuser.dat	[view file attributes]  
-
-**PowerShell: “file system navigation”**  
-\>dir		[alias for “get-childitem”]  
-\>get-alias dir  
-\>get-help get-childitem	[dir, ls, gci]  
-\>dir c:\users\security\ntuser.dat -force  
-\>dir c:\users\security\ntuser.dat -force | select *  
-\>get-childitem -attributes h  
-
-**cmd: “services”**  
-\>help | findstr /i service		[find “help” entries including the word “service”]  
-\>help sc	[examples!]  
-\>sc query  
-
-**PowerShell: “services”**  
-\>get-command -noun *service*  
-\>get-help get-service  
+## File-System - cmd
+Search "cmd" help for commands containing "file":
+```
+help | findstr /i file  
+```
+Clear the screen!:
+```
+cls
+```
+Get help on the "dir" command:
+```
+help dir   
+```
+Run the "dir" command to view contents of the current directory:
+```
+dir
+```
+Move "up" on directory ("parent" of the current path), then view your current "working" directory (where you are in the file system):
+_NOTE: ".\" = the current directory!_<br />
+```
+cd..
+```
+```
+cd
+```
+Change to a specific directory using a "path" or a system "variable":
+```
+cd c:\users\administrator
+```
+```
+cd %userprofile%
+```
+View details for a "hidden" (/ah) file named "ntuser.dat" in your current directory or a subdirectory (/s):
+```
+dir /ah /s ntuser.dat
+```
+View the file attributes (h=hidden,a=archive,s=system, r=read-only, etc.):
+```
+attrib c:\users\administrator\ntuser.dat	[view file attributes]  
+```
+***
+## File-System - PowerShell  
+Check the cmdlet associated with the "dir" alias:
+```
+get-alias dir
+```
+Use the "dir" alias to invoke "get-childitem" and view the contents of the current directory:
+_NOTE: Are you running "dir" (cmd command) or "dir" (PowerShell alias)? It depends on your current shell, so pay attention!_
+```
+dir
+```
+Get help with the "get-childitem" cmdlet (note other aliases: gci, ls):
+```
+get-help get-childitem
+```
+Use the "dir" alias to view the "ntuser.dat" details:
+```
+dir c:\users\security\ntuser.dat -force  
+```
+View all properties for a specific file:
+```
+dir c:\users\security\ntuser.dat -force | select *  
+```
+View all "hidden" files in the current directory:
+```
+get-childitem -attributes h  
+```
+***
+## Services - cmd:
+Search cmd "help" for commands containing the case-insensitive string "service":
+```
+help | findstr /i service
+```
+Get help with the "service controller" (sc) command:
+```
+help sc
+```
+Query all services:
+```
+sc query  
+```
+***
+## Services - PowerShell
+Search PowerShell cmdlets that have a "noun" containing "service":
+```
+get-command -noun *service*  
+```
+Get help:
+```
+get-help get-service
+```  
 \>get-service win*  
 \>get-service winrm | select *  
 
