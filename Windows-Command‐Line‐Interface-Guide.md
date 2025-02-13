@@ -1,9 +1,8 @@
-### What follows are some useful PowerShell and CMD commands for review and investigation of Windows OS settings, configuration, and artifacts, broken down categorically, with roughly equivalent commands for both PowerShell and CMD: 
-
-NOTE: Stuff in [brackets] is just description/commentary, not part of the commands! I also use the ">" symbol just to differentiate Windows CLI from Linux CLI "$"
+What follows are some useful PowerShell and CMD commands for review and investigation of Windows OS settings, configuration, and artifacts, broken down categorically, with roughly equivalent commands for both PowerShell and CMD: 
 
 ## PowerShell: “general” ##  
-Get help with PowerShell commands in general:
+Get help with PowerShell commands in general:<br />
+_NOTE: "Ctrl + L" = Clear the Screen!_<br />
 ```
 get-help
 ```
@@ -32,7 +31,8 @@ $psversiontable
 ```
 ***
 ## cmd: “general”
-Get help with cmd:
+Get help with cmd:<br />
+_NOTE: "cls" = Clear the Screen!_<br />
 ```
 help
 ```  
@@ -62,26 +62,62 @@ Show running processes and search ("/fi" = filter) output looking for processes 
 ```
 tasklist /v /fi “username eq security” 
 ```
-Write output to file: [up arrow to repeat last command!]  
-\> hostname [check hostname]  
-\>tasklist /v >> tasklist-host123-06052024.txt	[/fo csv >> tasklist.csv]  
+Check the hostname and then write output of "tasklist" to a text file (">>" = append output to file):<br />
+_NOTE: I like to name my output files as descriptively as possible, including the "host," the date/timestamp, and a description of the contents!_<br />
+```
+hostname
+```
+```
+tasklist /v >> tasklist-host123-06052024.txt
+```
+Alternatively, output to a csv file:
+```
+tasklist /v /fo csv >> tasklist-host123-06052024.csv
+```
+***
 
-**PowerShell: “running processes”**  
-\>get-help  
-\>update-help  
-\>get-command *process  
-\>get-help get-process  
-\>get-help get-process -examples [NOTE: ps=alias for get-process]  
-\>get-process  
-\>get-help get-process -full | more [see “Handles”]  
-”Ctrl + L” = clear screen!  
-\>ps | more  
-\>ps | get-member  [Object-Oriented Pipeline!][Properties!]  
-\>ps | get-member | where membertype -eq “Property”  
-\>ps | select-object processname,sessionid,id  
-Write output to file? [up arrow!]  
-\>$hostname=hostname [check hostname]
-\>ps | select-object processname,sessionid,id | export-csv c:\users\security\desktop\ps-$hostname-06052024.csv -NoTypeInformation [use hostname as variable to name file output]  
+### PowerShell: “running processes”
+Search for commands that include the word "process":  
+```
+get-command *process  
+```
+Get help on the "get-process" cmdlet: 
+```
+get-help get-process  
+```
+Get help, with examples, and note "aliases" (eg "ps"):
+```
+get-help get-process -examples
+```
+Run the "get-process" cmdlet:
+```
+get-process  
+```
+Use the "ps" alias to run "get-process":
+```
+ps | more  
+```
+View the components of the "get-process" command by sending the output of the "get-process" alias to the "get-member cmdlet:
+```
+ps | get-member
+```
+View the available "properties" for the "get-process" cmdlet:
+```
+ps | get-member | where membertype -eq “Property”  
+```
+View specific "properties" for processes: 
+```
+ps | select-object processname,sessionid,id  
+```
+Create a "hostname" variable to use in the name of our output file, then write select properties of the ps command to a CSV file, don't include command header output ("-NoTypeInformation"):
+```
+$hostname=hostname
+```
+_NOTE: Change the output file path as desired!_<br />
+```
+ps | select-object processname,sessionid,id | export-csv c:\users\security\desktop\ps-$hostname-06052024.csv -NoTypeInformation 
+```
+***
 
 **cmd: “network info”**  
 \>ipconfig /?  
