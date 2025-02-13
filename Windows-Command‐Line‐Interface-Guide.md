@@ -265,6 +265,14 @@ View all "hidden" files in the current directory:
 ```
 get-childitem -attributes h  
 ```
+View "access" permissions for a folder:
+```
+(get-acl c:\programdata).access
+```
+View "access" permissions for "users":
+```
+(get-acl c:\programdata).access | where identityreference -like *users*
+```
 ***
 ## Services - cmd:
 Search cmd "help" for commands containing the case-insensitive string "service":
@@ -289,45 +297,135 @@ Get help:
 ```
 get-help get-service
 ```  
-\>get-service win*  
-\>get-service winrm | select *  
-
-**cmd: “tasks”**  
-\>help | findstr /i task  
-\>help schtasks  
-\>schtasks /query /? 	[context-specific help!]  
-\>schtasks /query /v  
-\>schtasks /query /tn “taskname”  
-\>schtasks /query /v /fo csv | more	[“ctrl+c” to stop/interrupt output]  
-
-**PowerShell: “tasks”**  
-\>get-command -noun *task*  
-\>get-help get-scheduledtask  
-\>get-scheduledtask  
-\>get-scheduledtask -taskname *defend*  
-\>get-scheduledtask -taskname “*defender sched*” | select *  
-
-**cmd: “User Accounts” [identity]**  
-\>cmdkey /?	[Stored credentials!]  
-\>cmdkey /list  
-\>cmdkey /delete:targetname  
-\>net user /?  
-\>net user  
-\>net user bsmith P@ssw0rd! /ADD  
-\>net localgroup /?  
-\>net localgroup administrators  
-\>net accounts		[show account settings, password requirements, etc.]  
-
-**PowerShell: “User Accounts” [identity]**  
-\>get-command -noun *user  
-\>get-command -noun local*  
-\>get-localuser -name Administrator | select *	[see all properties of the Administrator account]  
-\>get-localgroup 	[show all local groups]  
-\>get-localgroupmember -name Administrators | select sid	[show sid of Administrators local group]  
-
-**PowerShell: “Active Directory”**  
-\>get-aduser –filter *  
-\>get-adgroupmember “domain admins”  
-\>get-adcomputer –filter * | select name  
-
+Get services that start with "win":
+```
+get-service win*  
+```
+Get all info about the "winrm" service:
+```
+get-service winrm | select *  
+```
+***
+## Scheduled Tasks - cmd
+Search cmd help for "task":
+```
+help | findstr /i task  
+```
+Get help on the "schtasks" command:
+```
+help schtasks  
+```
+Get context-specific help for the schtasks command:
+```
+schtasks /query /?
+```
+Query all scheduled task, with verbose output:
+```
+schtasks /query /v  
+```
+Get info about a specific task (change "taskname" to an actual task on your host):
+```
+schtasks /query /tn “taskname”  
+```
+Get verbose output in CSV format for all tasks ("Ctrl+C" to cancel/interrupt output):
+```
+schtasks /query /v /fo csv | more
+```
+***
+## Scheduled Tasks - PowerShell
+Search PowerShell cmdlets for "nouns" containing the string "task":
+```
+get-command -noun *task*  
+```
+Get help:
+```
+get-help get-scheduledtask  
+```
+Get info on all scheduled tasks:
+```
+get-scheduledtask  
+```
+Get info about tasks with taskname including "defend":
+```
+get-scheduledtask -taskname *defend*  
+```
+Get detailed info about any task with taskname including "defender sched":
+```
+get-scheduledtask -taskname “*defender sched*” | select *  
+```
+***
+## Identity/User Accounts - cmd
+Get help on using "cmdkey":
+```
+cmdkey /?
+```
+View information about cached (stored) credentials:
+```
+cmdkey /list  
+```
+Remove a "stored" credential:
+```
+cmdkey /delete:targetname  
+```
+Get help using the "net user" command:
+```
+net user /?  
+```
+Run "net user":
+```
+net user  
+```
+Add a user named "bsmith":
+```
+net user bsmith P@ssw0rd! /ADD  
+```
+Get help on the "net localgroup" command:
+```
+net localgroup /?  
+```
+Get info on the local "administrators" group:
+```
+net localgroup administrators  
+```
+View account settings/requirements:
+```
+net accounts
+```
+***
+## Identity/User Accounts - PowerShell
+Search PowerShell for cmdlets nouns ending in "user" or beginning with "local":
+```
+get-command -noun *user  
+```
+```
+get-command -noun local*  
+```
+Get all properties for the local user account "Administrator":
+```
+get-localuser -name Administrator | select *
+```
+Show all local groups:
+```
+get-localgroup
+```
+Get the security identifier (sid) for the local group "Administrators":
+```
+get-localgroupmember -name Administrators | select sid	[show sid of Administrators local group]  
+```
+***
+## Active Directory - PowerShell
+_Please note that the Active Directory PowerShell module must be installed and imported into your session for these to work!_
+Get info on all AD users:
+```
+get-aduser –filter *  
+```
+Show all members of the "domain admins" AD group:
+```
+get-adgroupmember “domain admins”  
+```
+Show the name of all "computers" in AD:
+```
+get-adcomputer –filter * | select name  
+```
+***
 ...TO BE CONTINUED...
