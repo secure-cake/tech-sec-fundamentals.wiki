@@ -2,23 +2,66 @@
 
 NOTE: Stuff in [brackets] is just description/commentary, not part of the commands! I also use the ">" symbol just to differentiate Windows CLI from Linux CLI "$"
 
-**PowerShell: “general”**  
-\>get-help [alias = help]  
-\>get-help get-childitem [get help for a specific command]  
-\>get-help get-childitem -examples  
-\>get-command -verb get [find all cmdlets starting with “get”]  
-\>get-command -noun *tcp*	[find all cmdlets with “tcp” in the “noun”]  
-\>get-command | measure	[count all available commands]  
-\>$psversiontable [displays the built-in PowerShell Version Table]  
-
-**cmd: “running processes”**  
-\>help  
-\>help | findstr /i task [Pipeline!]  
-\>help tasklist  
-\>tasklist  
-\>takslist | more  
-\>tasklist /v | more  
-\>tasklist /v /fi “username eq security”  
+## PowerShell: “general” ##  
+Get help with PowerShell commands in general:
+```
+get-help
+```
+Get help with a specific command:
+```
+get-help get-childitem
+```
+Get help with a specific command, showing example commands:
+```
+get-help get-childitem -examples
+```
+Get commands by specifying a complete or partial verb or noun:
+```
+get-command -verb get
+```
+```
+get-command -noun *tcp*
+```
+Count (measure) the output of a command: 
+```
+get-command | measure
+```
+Show PowerShell version information: 
+```
+$psversiontable
+```
+***
+## cmd: “general”
+Get help with cmd:
+```
+help
+```  
+Get help, searching the output ("|" = pipe output from first command to the next command) for a case-insensitive ("/i") string, eg "task":
+```
+help | findstr /i task  
+```
+Get help for a specific cmd command:
+```
+help tasklist 
+```
+***
+## cmd: “running processes”
+Show running processes:
+```
+tasklist  
+```
+Show running processes, paginate output: 
+``` 
+takslist | more  
+```
+Show running processes with greater detail ("/v" = verbose):
+```
+tasklist /v | more  
+```
+Show running processes and search ("/fi" = filter) output looking for processes associated with the user named "security":
+```
+tasklist /v /fi “username eq security” 
+```
 Write output to file: [up arrow to repeat last command!]  
 \> hostname [check hostname]  
 \>tasklist /v >> tasklist-host123-06052024.txt	[/fo csv >> tasklist.csv]  
