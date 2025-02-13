@@ -161,17 +161,44 @@ Use the "tracert" command to "trace" the route from your host to "cisco.com" (ma
 tracert cisco.com
 ```
 ***
-## PowerShell: “network info”**  
-\>get-command -noun *tcp*
-\>get-command -noun *netip*  
-\>get-nettcpconnection [show tcp connection info]  
-\>get-nettcpconnection | select *  
-\>get-nettcpsetting [show tcp settings]  
-\>get-netipaddress [show ip addresses]  
-\>test-netconnection cisco.com	[“ping” cisco.com]  
-\>test-netconnection -traceroute cisco.com	[trace route from your host to cisco.com]  
-
-**cmd: “file system navigation”**  
+## PowerShell: “network info”
+Find all PowerShell commands with a "noun" containing "tcp" or "netip":
+```  
+get-command -noun *tcp*
+```
+```
+get-command -noun *netip*  
+```
+Show tcp connection info using the "get-nettcpconnection" command:
+```
+get-nettcpconnection
+```
+Show all available properties: 
+```
+get-nettcpconnection | select *  
+```
+Show tcp settings:
+```
+get-nettcpsetting
+```
+Show IP addresses on this host: 
+```
+get-netipaddress
+```
+Use "test-netconnection" to test connectivity to "cisco.com" using "ICMP/Ping" (default):
+```
+test-netconnection cisco.com
+```
+Test connectivity to "cisco.com" on TCP port "443":
+```
+test-netconnection cisco.com -port 443
+```
+Trace the route from your host to "cisco.com":
+```
+test-netconnection -traceroute cisco.com
+```
+***
+## cmd: “file system navigation”
 \>help | findstr /i file  
 \>cls [clear screen!]  
 \>help dir   
