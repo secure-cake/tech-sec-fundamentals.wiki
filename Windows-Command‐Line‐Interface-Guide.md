@@ -76,7 +76,7 @@ tasklist /v /fo csv >> tasklist-host123-06052024.csv
 ```
 ***
 
-### PowerShell: “running processes”
+## PowerShell: “running processes”
 Search for commands that include the word "process":  
 ```
 get-command *process  
@@ -119,19 +119,49 @@ ps | select-object processname,sessionid,id | export-csv c:\users\security\deskt
 ```
 ***
 
-**cmd: “network info”**  
-\>ipconfig /?  
-\>ipconfig /all	[view IP configuration for interfaces]  
-\>ipconfig /displaydns	[shows cached DNS entries]  
-\>netstat /?	[display tcp/ip connection info]  
-\>netstat -abo	[a = all; b = executable; o = owning process]  
-\>netstat -abo -p tcp 	[a=all; b=executable; o=owning process; -p tcp = tcp protocol only]  
-\>netstat -q | findstr /i LISTEN	[filter and show all “LISTENING” ports]  
-\>ping cisco.com -4	[test connectivity to cisco.com using IPv4]  
-\>ping cisco.com -6 -t	[test connectivity to cisco.com using IPv6 “continuously”, “Ctrl+C” to cancel]  
-\>tracert cisco.com	[trace route from your host to cisco.com, default 30 hops]  
-
-**PowerShell: “network info”**  
+## cmd: “network info”
+View "ip configuration" command help:
+```
+ipconfig /?  
+```
+View "all" (detailed info) ip configuration:
+```
+ipconfig /all
+```
+View cached DNS records on this "host":
+```
+ipconfig /displaydns
+```
+Get help using the "netstat" command, then view network socket information (tcp/ip connection info):
+```
+netstat /?
+```
+View "all" sockets (-a), show associated "executable" (-b), show the "owning" process for the connection (-o):
+```
+netstat -abo
+```
+Repeat the above command but just show "tcp" protocol connections: 
+```
+netstat -abo -p tcp
+```
+Search netstat output (-q = all connections, listening and non-listening, bound and unbound) for the case-insensitive string ("/i") "listen," to show listening ports: 
+```
+netstat -q | findstr /i LISTEN
+```
+Use "ping" to test connectivity to "cisco.com," using IPv4:
+```
+ping cisco.com -4
+```
+Use "ping" to test connectivity to "cisco.com" continuously (-t), using IPv6 [hit "Ctrl+C" to cancel the "ping" command]:
+```
+ping cisco.com -6 -t
+```
+Use the "tracert" command to "trace" the route from your host to "cisco.com" (max 30 hops by default):
+```
+tracert cisco.com
+```
+***
+## PowerShell: “network info”**  
 \>get-command -noun *tcp*
 \>get-command -noun *netip*  
 \>get-nettcpconnection [show tcp connection info]  
