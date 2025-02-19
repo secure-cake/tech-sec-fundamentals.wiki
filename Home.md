@@ -32,6 +32,12 @@ https://leakix.net
 
 https://search.censys.io
 
+https://www.maltego.com/
+
+https://tineye.com/
+
+https://osintframework.com/
+
 Misc Links:
 
 https://browserling.com
@@ -41,6 +47,8 @@ https://urlscan.io
 https://adsecurity.org/?p=1515
 
 https://overthewire.org
+
+https://underthewire.tech/wargames
 
 Video Links:
 
