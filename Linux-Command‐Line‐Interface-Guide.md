@@ -1,4 +1,4 @@
-### What follows are some useful bash/zsh commands for review and investigation of Linux OS settings, configuration, and artifacts, broken down categorically: 
+What follows are some useful bash/zsh commands for review and investigation of Linux OS settings, configuration, and artifacts, broken down categorically: 
 
 NOTE: Stuff in [brackets] is just description/commentary, not part of the commands! 
 
@@ -6,35 +6,95 @@ NOTE: Stuff in [brackets] is just description/commentary, not part of the comman
 General syntax = “command --option argument”  
 NOTE: $ = Standard User, #=root (UID 0, eg “super admin”)  
 
-**Help:**  
-$command --help  
-$man command  
-$echo $0  [what shell are you using?]  
-$whoami [get user info]  
-$id [get more verbose user info]  
-$pwd [where are you in the file system?]  
+## General/Misc:
 
-**Running Processes:**  
-$ps -aux  
-$ps -aux | grep root | less  [pagenated output, searching for "root"]  
-$ps -auxfww	[a=all, f=full w/cmd args, w=wide, ww=unlimited width, x=lift bsd tty restriction]  
-$sudo lsof  [alternate view, "list open files"...processes, etc.]  
-$top	[“q” to “quit”/exit][running processes by resources used]  
+Help (replace "command" with a command!):
+```
+$command --help
+```
+Get "detailed" help (replace "command" with a command!):
+```
+$man command 
+```
+What shell are you using?:
+```
+$echo $0
+```
+Info about the currently-logged in user:
+```
+$whoami
+```
+More verbose info about the currently-logged-in user:
+```
+$id
+```
+Print working directory (where are you "on the file system?"):
+```
+$pwd
+```
+## Running Processes:
+Get info about running processes as standard user (-a = all; -f=full; -w=wide, -x=remove bsd tty restriction:
+```
+$ps -aux
+```
+Get info about running processes as elevated user ("sudo") and search for "root," pagenating output:
+```
+$sudo ps -aux | grep root | less
+```
+View details...(a=all, f=full w/cmd args, w=wide, ww=unlimited width, x=lift bsd tty restriction):
+```
+$ps -auxfww
+```
+Alternate way to view info about running processes ("list open files"):
+```
+$sudo lsof
+```
+View processes by resource utilization (type "q" to quit): 
+```
+$top
+```
+## Disk:
+View disk partitions (that's a lowercase "-L" below):
+```
+$sudo fdisk -l
+```
+View disk utilization (-T= show type, -h = human-readable sizes):
+```
+$df -Th
+```
 
-**Disk:**  
-$sudo fdisk -l	[“lowercase L”]  
-$df -Th  [info about file system, "T" show file system type, "h" human readable sizes]  
+## File System:
+Show current directory:
+```
+$pwd
+```
+Change directory by moving "up" one dir in the file system:
+```
+$cd ..
+```
+Return to the currently-logged-in user home directory:
+```
+$cd
+```
+List directory contents:
+```
+$ls
+```
+List directory contents (-l=long, -a=all):
+```
+$ls -la
+```
+Change to a specific directory ("absolute" dir references begin with a "/"):
+```
+$cd /home/kali
+```
+Change to a specific "relative" directory (no leading "/", relative to your current location): 
+```
+$cd kali
+```
 
-**File System:**  
-$pwd  [show current directory]  
-$cd .. 	[move up one directory]  
-$cd	[return to “home” directory]  
-$ls  [list current directory content]  
-$ls -la	[l=long, a=all]  
-$cd /home/kali		[absolute dir reference, starts with “/”]  
-$cd kali		[relative reference, no leading “/”]  
+## Files:
 
-**Files:**  
 $echo text >>test.txt [output "text" to a file]  
 $cat test.txt [display contents of "test"]  
 $grep text test.txt [search contents of "test" for "text"]  
