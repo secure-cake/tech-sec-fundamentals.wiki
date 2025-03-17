@@ -57,8 +57,8 @@ https://youtu.be/IBeUz7zMN24?feature=shared [AD - Kerberoasting]
 ## Week 1 Course Links
 FINAL Quiz: 
 
-https://bit.ly/be-week1-quiz
+https://dub.sh/be-week1-quiz
 
 Course Evaluation Form:
 
-https://bit.ly/be-week1-survey
+https://dub.sh/be-week1-survey
