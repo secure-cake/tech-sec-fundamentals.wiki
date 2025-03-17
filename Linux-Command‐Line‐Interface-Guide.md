@@ -167,6 +167,7 @@ $cat test.txt | cut -d “ “ -f3-5
 Search the contents of "filename.txt" for the string "abc":
 ```
 $grep abc filename.txt
+```
 Search all contents of the current directory and subdirectories (-r=recursive; "./"=the current dir; -i=case insensitive) for the case-insensitive string "abc":
 ```
 $grep -i -r abc ./
@@ -181,37 +182,74 @@ $reboot
 ```
 
 ## Services:
+Show all "running" services:
+```
+$systemctl --type=service --state=running
+```
+Show all services in a "failed" state:
+```
+$systemctl --type=service --state=failed
+```
+Show the status of a specific services named "polkit":
+```
+$systemctl status polkit
+```
 
-$systemctl --type=service --state=running	[show all running services]  
-$systemctl --type=service --state=failed		[show all failed services]  
-$systemctl status polkit		[shows details of a specific service, “polkit” in this example]  
+## Scheduled Tasks/Jobs:
+Check running processes for keyword "cron" (cron="chronological," scheduled-task service):
+```
+$ps aux | grep cron
+```
+Show contents of the "chronological table" (crontab - default/template):
+```
+$cat /etc/crontab
+```
+Create/edit a scheduled task entry for your user profile:
+```
+$crontab -e
+```
+View crontab entries for another user, eg "root" (must elevate using "sudo"):
+```
+$sudo crontab -u root -l
+```
 
-**Scheduled Tasks/Jobs:**  
-$ps aux | grep cron	[make sure cron is running]  
-$cat /etc/crontab	[view default/example cron job template]  
-$crontab -e		[create/edit a cron job associated with your user profile]  
-$sudo crontab -u root -i		[review cron jobs for another user, eg “root”]  
+## Nano - Text Editor:
+Opens "filename.txt" in the current directory. If one does not exist, it "nano" creates one:
+```  
+$nano filename.txt
+```
+Some useful "nano" keyboard shortcuts:<br />
+“Ctrl + G” = Help<br />  
+“Ctrl + K” = Cut<br />  
+“Ctrl + U” = Paste<br />  
+“Ctrl + /” = Go To Line<br />  
+“Alt + U” = Undo<br />  
+“Alt + E” = Redo<br />  
+“Alt + M” = Enable Mouse<br />  
 
-**Nano:**  
-$nano filename.txt	[creates a file in current directory named filename.txt]  
-“Ctrl + G” = Help  
-“Ctrl + K” = Cut  
-“Ctrl + U” = Paste  
-“Ctrl + /” = Go To Line  
-“Alt + U” = Undo  
-“Alt + E” = Redo  
-“Alt + M” = Enable Mouse  
+## SSH:
+Check to see if the secure shell ("ssh") server service is installed:
+```
+$sudo apt list *ssh-server*
+```
+Check to see if the "ssh" service is running: 
+```
+$systemctl --type=service --state=running | grep -i ssh
+```
+View all running processes containing the keyword "ssh":
+```
+$ps aux | grep ssh
+```
+Show currently logging-in user sessions and session type (tty = native terminal; pts = pseudo terminal):
+```
+$who
+```
+SSH from Windows or other Linux host to "192.168.1.1" using the "user" account (type "exit" or "logout" to disconnect the session):
+```
+ssh username@192.168.1.1
+```
 
-**SSH:**  
-$sudo apt list *ssh-server*	[is an ssh-server installed?]  
-$systemctl --type=service --state=running | grep -i ssh	[see if any “ssh” services are running]  
-$ps aux | grep ssh	[view all running process with “ssh” keyword]  
-$who		[tty = native terminal; pts = “pseudo” terminal, ssh, etc.]  
-SSH from Windows example command:
-\>ssh username@192.168.1.1	[start an “ssh” session, replace username and IP address!]  
-[type “exit” or “logout” to end an SSH session]  
-
-**Users:**  
+## Users:
 $users		[displays user accounts]  
 $useradd --help		[get help for the useradd command]  
 $sudo useradd test	[add a user named “test,” no pw set]  
