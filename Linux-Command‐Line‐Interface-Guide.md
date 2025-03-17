@@ -1,8 +1,6 @@
 What follows are some useful bash/zsh commands for review and investigation of Linux OS settings, configuration, and artifacts, broken down categorically: 
 
-NOTE: Stuff in [brackets] is just description/commentary, not part of the commands! 
-
-**bash/zsh:**  
+## bash/zsh:
 General syntax = “command --option argument”  
 NOTE: $ = Standard User, #=root (UID 0, eg “super admin”)  
 
@@ -94,34 +92,96 @@ $cd kali
 ```
 
 ## Files:
+Output "text" to a file named "test.txt" (">>" = append file contents):
+```
+$echo text >> test.txt
+```
+Display contents of "test.txt" to  STDOUT (the screen):
+```
+$cat test.txt
+```
+Search "test.txt" for the string "abc":
+```
+$grep abc test.txt
+```
+Elevate permissions using "sudo" and search the "/etc" directory for files starting with "ssh":
+```
+$sudo find /etc -iname ssh*
+```
 
-$echo text >>test.txt [output "text" to a file]  
-$cat test.txt [display contents of "test"]  
-$grep text test.txt [search contents of "test" for "text"]  
-$sudo find /etc -iname ssh*	[iname=case insensitive][search for "ssh," case-insensitive, starting at "/etc"]  
+## Networking:
+Show network interface configuration info:
+```
+$ifconfig
+```
+Show "IP addresses," brief output:
+```
+$ip -br a
+```
+Show network-socket info (-a=all, -n=no name resolution, -t=tcp, -u=udp, -p=PID of associated program):
+```
+$sudo netstat -antup
+```
+Search all "tcp/udp" sockets for "port 22":
+```
+$sudo lsof -i :22
+```
+Show the configured name servers (resolv.conf file):
+```
+$cat /etc/resolv.conf
+```
+Query the "A" DNS name record for "cisco.com":
+```
+$nslookup cisco.com
+```
+Check the MX (mail exchanger) DNS record for Cisco, using Google's DNS servers:
+```
+$nslookup -type=mx cisco.com 8.8.8.8
+```
+Check connectivity to "cisco.com" using ICMP ("ping") twice (-c 2) via IPv4 (-4):
+```
+$ping cisco.com -c 2 -4
+```
+Trace the network route from your Host to "cisco.com":
+```
+$traceroute cisco.com
+```
 
-**Networking:**  
-$ifconfig	[show network interface config]  
-$ip -br a	[show ip addresses]  
-$sudo netstat -antup	[show all network socket info w/o name resolution, with PID and program]  
-$sudo lsof -i :22		[show all tcp/udp connections for port 22]  
-$cat /etc/resolv.conf	[show configured name servers - dns]  
-$nslookup cisco.com	[lookup the A record for cisco.com using default DNS server]  
-$nslookup -type=mx cisco.com 8.8.8.8	[lookup MX record for cisco.com using Google DNS]  
-$ping cisco.com -c 2 -4		[test connectivity to cisco.com using IPv4, sending two echo requests]  
-$traceroute cisco.com	[trace network path from your host to cisco.com, default = 30 hops]  
+## Misc:
+Count the number of lines in the file "test.txt":
+```
+$cat test.txt | wc -l
+```
+Output the contents of the file "test.txt" to STDOUT (screen), sorting output and omitting duplicates:
+```
+$cat test.txt | sort -u
+```
+Copy the file "test.txt" to "test2.txt" in the current file path:
+```
+$cp test.txt test2.txt
+```
+Send the contents of "test.txt" to STDOUT (screen), "cutting" the output on a "space" delimiter, and showing only columns 3, 4, and 5):
+```
+$cat test.txt | cut -d “ “ -f3-5
+```
+Search the contents of "filename.txt" for the string "abc":
+```
+$grep abc filename.txt
+Search all contents of the current directory and subdirectories (-r=recursive; "./"=the current dir; -i=case insensitive) for the case-insensitive string "abc":
+```
+$grep -i -r abc ./
+```
+Shut down the Linux host (-h=halt, now=now!):
+```
+$shutdown -h now
+```
+Restart the Linux host:
+```
+$reboot
+```
 
-**Misc:**  
-$cat test.txt | wc -l	[counts lines]  
-$cat test.txt | sort -u	[sorts output, omitting duplicate values]  
-$cp test.txt test2.txt	[copies test.txt to test2.txt]  
-$cat test.txt | cut -d “ “ -f3-5	[“cuts” output based on a space delimiter, outputting columns 3-5]  
-$grep string filename.txt	[search a file for a keyword/string]  
-$grep -i -r string ./	[case-insensitive, recursive search for “string” in current directory and subdirs]  
-$shutdown -h now	[shutdown…now!]  
-$reboot		[reboot!]  
+## Services:
 
-**Services:**  
 $systemctl --type=service --state=running	[show all running services]  
 $systemctl --type=service --state=failed		[show all failed services]  
 $systemctl status polkit		[shows details of a specific service, “polkit” in this example]  
