@@ -51,6 +51,11 @@ View processes by resource utilization (type "q" to quit):
 ```
 top
 ```
+Show processes by resource utilization in a graphical format ("F10" to quit):
+```
+htop
+```
+
 ## Disk:
 View disk partitions (that's a lowercase "-L" below):
 ```
