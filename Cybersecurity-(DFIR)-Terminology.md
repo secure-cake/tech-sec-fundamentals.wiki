@@ -9,10 +9,14 @@ Palo Alto: [Glossary](https://www.paloaltonetworks.com/cyberpedia/glossary) (it'
 
 ***
 ### General Incident-Response Terminology (Priority 1)
-DFIR: Digital Forensics and Incident Response...these are NOT the same thing, though often closely related. DF is the process of acquiring, retaining, and analyzing digital evidence. IR is the process of responding to and recovering from a cybersecurity incident. 
+_DFIR_: Digital Forensics and Incident Response...these are NOT the same thing, though often closely related. DF is the process of acquiring, retaining, and analyzing digital evidence. IR is the process of responding to and recovering from a cybersecurity incident. 
 
-PICERL: Pronounced "pick earl" (more or less!) is an "incident response methodology," sort of a high-level standard operating procedure. P = Prepare; I = Investigate; C = Contain; E = Eradicate; R = Remediate; L = Lessons Learned. See individual definitions below!
+_PICERL_: Pronounced "pick earl" (more or less!) is an "incident response methodology," sort of a high-level standard operating procedure. P = Prepare; I = Investigate; C = Contain; E = Eradicate; R = Remediate; L = Lessons Learned. See individual definitions above/below!
 
+_Containment_: Stopping the bleeding! This is often an urgent part of dealing with an active attack/intrusion and entails stopping the ongoing attack. 
 
+_Eradication_: This is usually two-pronged: mitigating vulnerabilities that allowed this incident to occur, and undoing the unauthorized activity/changes to your environment, in anticipation of moving towards "remediation."
+
+_Remediation_: 
 
 
