@@ -15,8 +15,11 @@ _PICERL_: Pronounced "pick earl" (more or less!) is an "incident response method
 
 _Containment_: Stopping the bleeding! This is often an urgent part of dealing with an active attack/intrusion and entails stopping the ongoing attack. 
 
-_Eradication_: This is usually two-pronged: mitigating vulnerabilities that allowed this incident to occur, and undoing the unauthorized activity/changes to your environment, in anticipation of moving towards "remediation."
+_Eradication_: This is usually two-pronged: mitigating vulnerabilities that allowed this incident to occur, and undoing the unauthorized activity/changes to your environment, in anticipation of moving towards "recovery."
 
-_Remediation_: 
+_Recovery_: This is the process of returning to "business as usual" by restoring systems, services, and data to "production," while simultaneously ensuring their integrity and security.
+
+_Kill Chain_: The "Lockheed Martin Cyber Kill Chain" is a model for the typical stages of a cyber attack: recon-->weaponization-->delivery-->exploitation-->installation-->command and control-->actions on objective (see additional definitions below).
+ 
 
 
