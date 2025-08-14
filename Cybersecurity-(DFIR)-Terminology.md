@@ -8,7 +8,10 @@ NICSS: [Glossary](https://niccs.cisa.gov/resources/glossary) (it's NOT searchabl
 Palo Alto: [Glossary](https://www.paloaltonetworks.com/cyberpedia/glossary) (it's NOT searchable/downloadable, but it's NOT a gov site, so different perspective!)
 
 ***
-### General Incident-Response Terminology (Priority 1)
+### General Incident-Response Terminology (Priority 1...not in alphabetical order)
+
+_Adversary_: The "adversary" is our enemy, the "antagonist" in our IR story, sometimes referred to as a "threat actor," shortened as a "TA."
+
 _DFIR_: Digital Forensics and Incident Response...these are NOT the same thing, though often closely related. DF is the process of acquiring, retaining, and analyzing digital evidence. IR is the process of responding to and recovering from a cybersecurity incident. 
 
 _PICERL_: Pronounced "pick earl" (more or less!) is an "incident response methodology," sort of a high-level standard operating procedure. P = Prepare; I = Investigate; C = Contain; E = Eradicate; R = Remediate; L = Lessons Learned. See individual definitions above/below!
@@ -20,6 +23,7 @@ _Eradication_: This is usually two-pronged: mitigating vulnerabilities that allo
 _Recovery_: This is the process of returning to "business as usual" by restoring systems, services, and data to "production," while simultaneously ensuring their integrity and security.
 
 _Kill Chain_: The "Lockheed Martin Cyber Kill Chain" is a model for the typical stages of a cyber attack: recon-->weaponization-->delivery-->exploitation-->installation-->command and control-->actions on objective (see additional definitions below).
- 
+
+_MITRE ATT&CK Framework_: A knowledgebase of adversary tactics and techniques...[MITRE ATT&CK](https://attack.mitre.org/)
 
 
