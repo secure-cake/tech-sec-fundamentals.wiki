@@ -26,4 +26,11 @@ _Kill Chain_: The "Lockheed Martin Cyber Kill Chain" is a model for the typical 
 
 _MITRE ATT&CK Framework_: A knowledgebase of adversary tactics and techniques...[MITRE ATT&CK](https://attack.mitre.org/)
 
+***
+### General Adversary (Threat Actor) Behaviors/Standard-Operating-Procedures (Priority 2...in "attack" order)
+
+_Exploitation_: Taking advantage of a vulnerability to gain (initial access) or extend (pivot/escalate) unauthorized access and/or make unauthorized changes. 
+
+_Escalation_: The process of increasing access/capabilities by elevating permissions and/or acquiring additional access, e.g. going from "local admin" to "domain admin."
+
 
