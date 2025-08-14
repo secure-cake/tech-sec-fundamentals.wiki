@@ -60,8 +60,19 @@ _SMB_: "Server Message Block" is a very common protocol used for resource sharin
 
 _Web Shell_: Generally, this is a way to interact with and issue commands to the underlying Operating System (OS) of a web server and is more limited than a full "Shell" (see definition above). 
 
+### Common Defender (Blue Team) Detect and Prevent Components (Priority 4...in alphabetical order)
 
-_Web Shell_: 
+_EDR_: "Endpoint detection and response" refers to a security solution (technical control) that runs on a host (endpoint) to detect, prevent, and aid in response to unauthorized activity. It is sometimes generally referred to as "next generation antivirus" (next-gen AV) because of it's similarity in goals/functions with deep visibility into memory, process, behaviors on an endpoint, e.g. CrowdStrike Falcon, SentinelOne, CarbonBlack, Huntress, etc. 
+
+_IAM_: "Identity and access management" is a general term for how an environment manages resource access via users, roles, and permissions, e.g. Microsoft Active Directory (on-prem identity management), AWS IAM, Google Workspace Identity, etc. 
+
+_SIEM_: "Security information and event management" refers to a log aggregation and analysis platform, which incorporates security alerting and event correlation across multiple logging datasets to help defenders detect and investigate unauthorized access/activity. 
+
+_UEBA_: "User and entity behavior analytics" refers to monitoring user/entity authentication and access "behaviors" to identity unusual/abnormal activity. 
+
+***
+>>>Stay tuned...more to come!<<<
+
 
 
 
