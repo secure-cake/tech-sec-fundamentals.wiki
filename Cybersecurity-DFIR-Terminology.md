@@ -10,7 +10,7 @@ Palo Alto: [Glossary](https://www.paloaltonetworks.com/cyberpedia/glossary) (it'
 ***
 ### General Incident-Response Terminology (Priority 1...not in alphabetical order)
 
-_Adversary_: The "adversary" is our enemy, the "antagonist" in our IR story, sometimes referred to as a "threat actor," shortened as a "TA."
+_Adversary_: The "adversary" is our enemy, the "antagonist" in our IR story, sometimes referred to as a "threat actor," shortened as to "TA."
 
 _DFIR_: Digital Forensics and Incident Response...these are NOT the same thing, though often closely related. DF is the process of acquiring, retaining, and analyzing digital evidence. IR is the process of responding to and recovering from a cybersecurity incident. 
 
