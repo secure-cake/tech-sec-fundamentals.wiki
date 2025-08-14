@@ -33,4 +33,35 @@ _Exploitation_: Taking advantage of a vulnerability to gain (initial access) or 
 
 _Escalation_: The process of increasing access/capabilities by elevating permissions and/or acquiring additional access, e.g. going from "local admin" to "domain admin."
 
+_Pivot_: The general process moving laterally within an environment, e.g. gaining unauthorized access to HostA, then accessing (pivoting) to gain access to HostB.
+
+_Persistence_: Maintaining unauthorized access through system changes/reboots and/or attempts at discovery and eradication. 
+
+_Command and Control (C2)_: This is how the adversary communicates and interacts with compromised systems, almost always via the Internet. 
+
+_Exfiltration_: "Exfil" is unauthorized transfer of data out of an environment. 
+
+_Actions on Objective_: This refers to the adversary's goals and associated actions to achieve those goals. Determining what these are is generally speculative!
+
+***
+### Common Adversary (Threat Actor) Technical/Attack Components (Priority 3...in alphabetical order)
+
+_Golden Ticket_: On a criticality scale of 1-10, this is a 10! A "Golden Ticket" refers to a forged Kerberos ticket allowing perpetual, high-privileged  access to your Active Directory Domain (a.k.a. almost everything you care about). 
+
+_Kerberoasting_: This is a technique used to attack "Service Principal Names" (SPNs) within Active Directory. These are usually high-privileged accounts, and the attacks are hard to detect because they take advantage of the way Kerberos is designed to work. On a criticality scale of 1-10, if successful, depending on the permissions assigned to a compromised SPN, this is often an 8 or 9!
+
+_Living off the Land_: This is sometimes referred to as "LOLBINs" (living off the land binaries) or "LOLBAS" (living off the land binaries and scripts) and basically means the adversary is using tools already available in the environment, often tools that are commonly included in an Operating System (OS). 
+
+_RMM_: This generally refers to "remote monitoring and management" tools, which are often "legit" applications, repurposed and abused by adversaries. 
+
+_Shell_: Very generally, this is a way to interact with and issue commands to the Operating System (OS) of a host, e.g. "cmd" or "PowerShell" or "bash."
+
+_SMB_: "Server Message Block" is a very common protocol used for resource sharing on a network, e.g. file sharing, print sharing, etc. It has been abused/exploited FREQUENTLY over the years and is sometimes jokingly translated as "Shell My Box."
+
+_Web Shell_: Generally, this is a way to interact with and issue commands to the underlying Operating System (OS) of a web server and is more limited than a full "Shell" (see definition above). 
+
+
+_Web Shell_: 
+
+
 
