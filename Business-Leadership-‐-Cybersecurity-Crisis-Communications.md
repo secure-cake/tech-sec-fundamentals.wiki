@@ -6,6 +6,10 @@ In addition to a "plan," may I suggest a designated role, "Communications Liaiso
 
 Below, you'll find a proposed crisis communications outline, with a preamble of postscript of things to consider. 
 
+Here is a PPT deck template. 
+
+[Here](https://github.com/secure-cake/tech-sec-fundamentals/wiki/Cybersecurity-DFIR-Terminology) is the aforementioned DFIR glossary of terms. 
+
 ***
 
 ### Cybersecurity Event - Business Leadership Communications Outline
@@ -37,7 +41,12 @@ _NOTE: Be succinct, minimize technical terminology, refer to report/timeline for
 
 * Business [see Go/No-Go Decisions below]
 
-Return to #1, update, and repeat at predefined cadence. 
+#5 Optional - "On Deck":
+
+This is just a placeholder for pending actions, things to review/consider prior to next meeting, etc. 
+
+
+_Return to #1, update, and repeat at predefined cadence._ 
 
 ***
 
@@ -51,5 +60,17 @@ Go/No-Go Decisions: [vary by business type/entity] (assign roles/responsibilitie
 * External communications updates (scope, author, contents)?
 * Contact law enforcement?
 * Return to “business as usual?”
+
+
+***
+Postscript NOTES: 
+
+_Consider the following..._
+* Know your audience...customize accordingly
+* Define meeting/update cadence (I said it already, but it's worth repeating!)
+* Standardize on a time zone (e.g. UTC vs EST...UTC is most consistent but may be harder to interpret)
+* Predefine an event severity matrix (like 1-5 or critical/high/medium, don't overcomplicate it!)
+* Predefine “internal” and “external” scoping categories (see #3 above)
+* Implement out-of-band comms ( ~insert Schwarzenegger accent here please~ "do it, do it now!")
 
 
