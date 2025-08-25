@@ -6,7 +6,7 @@ In addition to a "plan," may I suggest a designated role, "Communications Liaiso
 
 Below, you'll find a proposed crisis communications outline, with a preamble of postscript of things to consider. 
 
-Here is a PPT deck template. 
+[Here](https://github.com/secure-cake/tech-sec-fundamentals/blob/main/IR-Crisis-Communications-08252025.pptx) is a PPT deck template. 
 
 [Here](https://github.com/secure-cake/tech-sec-fundamentals/wiki/Cybersecurity-DFIR-Terminology) is the aforementioned DFIR glossary of terms. 
 
