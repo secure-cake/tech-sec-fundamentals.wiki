@@ -14,6 +14,8 @@ _Adversary_: The "adversary" is our enemy, the "antagonist" in our IR story, som
 
 _DFIR_: Digital Forensics and Incident Response...these are NOT the same thing, though often closely related. DF is the process of acquiring, retaining, and analyzing digital evidence. IR is the process of responding to and recovering from a cybersecurity incident. 
 
+_CIRT_: Cybersecurity Incident Response Team...a.k.a. CSIRT...this is the technical team, usually outlined in an Incident Response plan, engaged to manage/perform the PICERL process (see below). 
+
 _PICERL_: Pronounced "pick earl" (more or less!) is an "incident response methodology," sort of a high-level standard operating procedure. P = Prepare; I = Investigate; C = Contain; E = Eradicate; R = Remediate; L = Lessons Learned. See individual definitions above/below!
 
 _Containment_: Stopping the bleeding! This is often an urgent part of dealing with an active attack/intrusion and entails stopping the ongoing attack. 
