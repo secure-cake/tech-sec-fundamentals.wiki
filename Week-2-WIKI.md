@@ -53,7 +53,7 @@ Don't forget to change <YOUR WINDOWS IP ADDRESS> to your Windows IP Address!
 ## Week 2 Course Links
 FINAL Quiz: 
 
-https://bit.ly/be-week2-quiz
+https://bit.ly/ (COMING SOON)
 
 Course Evaluation Form:
 
