@@ -5,7 +5,7 @@
 Windows Commands: [Cheat Sheet](https://github.com/secure-cake/tech-sec-fundamentals/wiki/Windows-Command%E2%80%90Line%E2%80%90Interface-Guide)<br />
 Linux Commands: [Cheat Sheet](https://github.com/secure-cake/tech-sec-fundamentals/wiki/Linux-Command%E2%80%90Line%E2%80%90Interface-Guide)<br />
 
-### Misc Links:<br />
+### Misc Microsoft Links:<br />
 Sysinternals: https://learn.microsoft.com/en-us/sysinternals/<br />
 Sysinternals Live: https://live.sysinternals.com<br />
 
@@ -49,6 +49,14 @@ https://adsecurity.org/?p=1515
 https://overthewire.org
 
 https://underthewire.tech/wargames
+
+Annual Cyber Reports:
+
+https://www.verizon.com/business/resources/reports/dbir/
+
+https://www.ibm.com/think/x-force/2024-x-force-threat-intelligence-index
+
+https://www.crowdstrike.com/en-us/global-threat-report/
 
 Video Links:
 
